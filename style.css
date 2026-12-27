@@ -624,6 +624,10 @@ section {
   opacity: 1;
 }
 
+.project-card:focus-within .project-overlay {
+  opacity: 1;
+}
+
 .project-links {
   display: flex;
   gap: var(--spacing-md);
@@ -1009,7 +1013,7 @@ section {
 
 /* Utility Classes */
 .fade-in {
-  animation: fadeInUp 0.6s ease-out forwards;
+  animation: fadeInUp 0.6s ease-out backwards;
 }
 
 .text-center {
